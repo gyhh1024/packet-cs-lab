@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/game/circuitgame.tsx","./src/components/game/cpupuzzlegame.tsx","./src/components/game/gamestore.ts","./src/components/game/gatesymbols.tsx","./src/core/co/tiny16.ts","./src/core/gates/engine.ts","./src/core/gates/levels.ts","./src/core/gates/routing.ts"],"version":"5.9.3"}

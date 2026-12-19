@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">组成原理实验室</string>
+    <string name="title_activity_main">数字逻辑与组成原理实验室</string>
+    <string name="package_name">com.pocketcslab.app</string>
+    <string name="custom_url_scheme">com.pocketcslab.app</string>
+</resources>
